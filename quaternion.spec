@@ -61,6 +61,8 @@ An IM client for the Matrix protocol.
 %autosetup -n %{oname}-%{version} -a 1 -p1
 rmdir lib
 mv libQuotient-* lib
+# Qt6::CorePrivate is not loaded by find_package() unless named.
+sed -i 's/REQUIRED Core Network Gui Test Sql/REQUIRED Core CorePrivate Network Gui Test Sql/' lib/CMakeLists.txt
 
 %build
 #export CC=gcc
