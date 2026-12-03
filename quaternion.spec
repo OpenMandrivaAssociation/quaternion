@@ -12,6 +12,7 @@ Source0:	https://github.com/quotient-im/Quaternion/archive/v0.0.97-beta2/%{oname
 Source1:	https://github.com/quotient-im/libQuotient/archive/0.9.2/libQuotient-0.9.3.tar.gz
 BuildRequires:	qmake-qt6
 BuildRequires:	cmake
+BuildRequires:	make
 BuildRequires:	cmake(Qt6)
 BuildRequires:	cmake(Qt6Core)
 BuildRequires:	cmake(Qt6Concurrent)
